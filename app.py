@@ -1,4 +1,4 @@
-import streamlit as st
+Тimport streamlit as st
 import pandas as pd
 import random
 import json
